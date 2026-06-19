@@ -1,0 +1,80 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(
+        to right,
+        #350000 0%,
+        #2a0000 30%,
+        #1a0000 60%,
+        #0a0000 85%,
+        #000000 100%
+    );
+}
+
+/* layout utama */
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px;
+    flex-wrap: wrap; /* biar HP tidak rusak */
+}
+
+/* kiri teks */
+.text {
+    color: white;
+    max-width: 500px;
+}
+
+/* kecil */
+.d {
+    font-size: clamp(18px, 3vw, 28px);
+    font-family: 'Arima', sans-serif;
+}
+
+/* nama besar */
+h1 {
+    font-family: Arial, sans-serif;
+    font-size: clamp(50px, 7vw, 100px);
+    margin: 0;
+}
+
+/* nama kedua */
+.geser {
+    font-family: "Aref Ruqaa Ink", serif;
+    font-size: clamp(40px, 6vw, 90px);
+    margin-top: -10px;
+}
+
+/* deskripsi */
+.p {
+    font-size: clamp(14px, 2vw, 18px);
+}
+
+/* tombol */
+.a {
+    display: inline-block;
+    margin-top: 20px;
+
+    color: #2f0101;
+    background-color: #ffffff;
+    padding: 10px 30px;
+    border-radius: 15px;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+/* gambar */
+.foto {
+    width: 320px;
+    max-width: 80%;
+    height: auto;
+}
+
+/* HP mode */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        text-align: center;
+    }
+}
